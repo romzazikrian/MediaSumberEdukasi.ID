@@ -3886,3 +3886,12 @@ section,
     font-size: 16px;
   }
 }
+.org-box img {
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 12px;
+}
+
+.org-box img:hover {
+  transform: scale(1.05);
+}
